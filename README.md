@@ -123,22 +123,20 @@ The Customer Behavior Dashboard includes:
 
 ## 9. Project Structure
 
+## 9. Project Structure
+
 ```text
-Customer-Behavior-Analysis/
+Customer_Behavior_Dashboard2/
 │
-├── Python/
-│   └── Customer_Behavior_Analysis.ipynb
-│
-├── SQL/
-│   └── Customer_Behavior_Analysis.sql
-│
-├── PowerBI/
-│   └── Customer_Behavior_Dashboard.pbix
-│
-├── Dashboard_Screenshot.png
+├── Customer_Behavior_Analysis.sql
+├── Customer_Behavior_Dashboard2 Screenshot 2026-12-22 230130.png
+├── Customer_behavior_dashboard(2).pbix
+├── customer_ behavior_python_powerbi pr 2.ipynb
+├── customer_shopping_behavior.csv
 │
 └── README.md
 ```
+
 
 ## 10. Dashboard Preview
 
