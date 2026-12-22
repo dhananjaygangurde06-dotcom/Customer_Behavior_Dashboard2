@@ -165,21 +165,4 @@ Artificial Intelligence and Data Science
 *This project is part of my practical learning journey in Data Analytics and Business Intelligence.*
 
 
-## 11. Conclusion
 
-This project provided practical experience in performing end-to-end data analytics using Python, SQL and Microsoft Power BI.
-
-By combining data exploration, ETL operations, SQL querying and interactive visualization, the project demonstrates how raw customer data can be transformed into meaningful information for business analysis and decision-making.
-
-## 12. Author
-
-**Dhananjay Gangurde**
-
-Third-Year Engineering Student  
-Artificial Intelligence and Data Science
-
-**Technical Interests:** Data Analytics | Business Intelligence | Python | SQL | Power BI
-
----
-
-*This project is part of my practical learning journey in Data Analytics and Business Intelligence.*
