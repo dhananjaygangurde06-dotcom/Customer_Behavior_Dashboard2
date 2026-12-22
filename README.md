@@ -143,7 +143,7 @@ Customer-Behavior-Analysis/
 ## 10. Dashboard Preview
 
 ### Customer Behavior Dashboard
-(https://github.com/dhananjaygangurde06-dotcom/Customer_Behavior_Dashboard2/blob/main/Customer_Behavior_Dashboard2%20Screenshot%202026-12-22%20230130.png)
+![Customer Behavior Dashboard](Customer_Behavior_Dashboard2%20Screenshot%202026-12-22%20230130.png)
 
 ## 11. Conclusion
 
